@@ -1,14 +1,17 @@
-# 상가 입지 리포트 (마포구) — 버전 2
+# 연남 자리이력서 — 연남동 골목 상권 분석
 
-마포구 주소를 넣으면 주변 상가, 상권·행정동 유동인구, 적정 월세를 바탕으로 창업 입지 점수와 상담 리포트를 보여 줍니다.
+연남동 지번을 넣으면 그 자리를 거쳐 간 가게 이력(서울시 인허가), 5개 골목 권역 비교, 연남동 업종 생존, 적정 월세와 함께 창업 입지 점수와 상담 리포트를 보여 줍니다.
 
-- 버전 2 (현재): https://ys31418838.github.io/sangga-report/
+- 연남 자리이력서 (현재): https://ys31418838.github.io/sangga-report/
+- 마포구판 (버전 2): https://ys31418838.github.io/sangga-report/mapo.html
 - 버전 1 원본 보관: https://ys31418838.github.io/sangga-report/v1/ (코드는 태그 `v1.0`, 브랜치 `v1-original`)
 - 버전 2에서 바뀐 점: [CHANGELOG_v2.md](CHANGELOG_v2.md)
 
 ## 파일
-- `index.html` : 리포트 화면
-- `mapo-data.js` : 화면이 쓰는 자료 (build_data.py가 만듭니다)
+- `index.html` : 연남 자리이력서 화면 (`yeonnam.html`은 여기로 넘겨 주는 옛 주소)
+- `mapo.html` : 마포구판 화면 (버전 2)
+- `mapo-data.js` : 두 화면이 함께 쓰는 자료 (build_data.py가 만듭니다)
+- `yeonnam-data.js` : 연남 전용 자료 — 지번별 가게 이력, 업종 생존, 권역 비교 (작업 폴더의 yeonnam_data.py가 서울시 인허가 기록으로 만듭니다, 자동 갱신 안 함)
 - `build_data.py` : 자료 생성 프로그램 (`osm_base.py`, `seoul_trdar.py`를 함께 씁니다)
 - `원본데이터/` : 유동인구(서울시 상권분석서비스 행정동·상권), 상권 영역·경계, 임대동향(한국부동산원), OSM 역·도로
 - `v1/` : 버전 1 화면과 자료 (고정 보관, 자동 갱신 안 함)
